@@ -1,0 +1,13 @@
+provider_name,pipeline_stage,contact_count,deals_value
+Dr. Provider 1,Qualified,37,279563
+Dr. Provider 2,Qualified,25,67222
+Dr. Provider 3,Qualified,26,122613
+Dr. Provider 4,Closed Won,33,235856
+Dr. Provider 5,Closed Won,36,159999
+Dr. Provider 6,Prospecting,36,211775
+Dr. Provider 7,Qualified,12,341973
+Dr. Provider 8,Closed Lost,35,243407
+Dr. Provider 9,Prospecting,31,359462
+Dr. Provider 10,Closed Won,21,477996
+Dr. Provider 11,Closed Lost,34,70818
+Dr. Provider 12,Prospecting,7,183643
